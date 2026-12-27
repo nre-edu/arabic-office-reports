@@ -10,7 +10,7 @@ from docx.opc.constants import RELATIONSHIP_TYPE as RT
 from openpyxl import load_workbook
 
 root = Path(__file__).resolve().parents[1]
-variants = {"codex": "codex/arabic-office-reports", "muse": "muse/arabic_office_reports"}
+variants = {"claude": "claude/arabic-office-reports", "codex": "codex/arabic-office-reports", "muse": "muse/arabic_office_reports"}
 variant = sys.argv.pop(1) if len(sys.argv) > 1 and sys.argv[1] in variants else "codex"
 sys.path.insert(0, str(root / variants[variant] / "scripts"))
 from arabic_report import ArabicReport, check_rtl
@@ -105,4 +105,3 @@ class Tests(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
-

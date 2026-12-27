@@ -2,7 +2,7 @@
 
 هذه النماذج للتدريب فقط. الأرقام والجهات وهمية. استخدم نسخًا محلية للتجربة.
 
-[صفحة الإصدار الرسمي v1.0.0](https://github.com/nre-edu/arabic-office-reports/releases/tag/v1.0.0) · [دليل التثبيت](../README.md)
+[تنزيل المهارة v1.1.0](https://github.com/nre-edu/arabic-office-reports/archive/refs/tags/v1.1.0.zip) · [مرفقات النماذج v1.0.0](https://github.com/nre-edu/arabic-office-reports/releases/tag/v1.0.0) · [دليل التثبيت](../README.md)
 
 <a id="report"></a>
 
