@@ -7,6 +7,17 @@
 
 [أمثلة جاهزة للنسخ والنتائج المتوقعة](examples/README.md) · [تنزيل المستودع ZIP](https://github.com/nre-edu/arabic-office-reports/archive/refs/heads/main.zip)
 
+## نماذج للمعاينة والتحميل
+
+جرّب المهارة ببيانات وهمية. يمكنك معاينة التقرير وقراءة محتوى ورقتَي Excel قبل تنزيل الملفات.
+
+| النموذج | المعاينة | التحميل المباشر |
+|---|---|---|
+| تقرير حالة مشروع قابل للتعديل | [معاينة التقرير بصيغة PDF](samples/sample-report-dummy.pdf) | [تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.docx) |
+| التقرير نفسه للطباعة | [عرض الصفحتين](samples/sample-report-dummy.pdf) | [تحميل PDF](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.pdf) |
+| مصنف متابعة بمعادلات حية | [عرض بيانات الورقتين](samples/README.md#workbook) | [تحميل XLSX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-workbook-dummy.xlsx) |
+| قالب Word فارغ | [معاينة تخطيط الصفحة](samples/README.md#template) | [تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/generic-blank-template.docx) |
+
 ## التثبيت
 
 نزّل الملف المضغوط وفكّه. افتح مجلد `arabic-office-reports-main` واختر نسختك. احتفظ بنسخة من أي إصدار سابق قبل استبداله. لا تحتاج إلى نسخ المستودع بالكامل إلى مجلد المهارات.
