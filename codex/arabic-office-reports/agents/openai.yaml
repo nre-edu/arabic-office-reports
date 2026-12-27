@@ -1,0 +1,4 @@
+interface:
+  display_name: "التقارير المكتبية العربية"
+  short_description: "صياغة تقارير عربية وتنسيق ملفات Word وExcel وPDF"
+  default_prompt: "استخدم $arabic-office-reports لتحويل ملاحظاتي إلى تقرير متابعة بالعربية يوضح النتائج ومصادر الأرقام والخطوات المقترحة."

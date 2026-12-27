@@ -1,0 +1,5 @@
+name: "arabic_office_reports"
+title: "Arabic Office Reports"
+description: "Build official Arabic RTL reports as DOCX and PDF on the user's official letterhead templates and Arabic RTL Excel workbooks, with justified text, right-aligned headings, live formulas, and verified tables, when the user asks for an Arabic report, PDF, Word, or Excel file."
+category: "Work and knowledge"
+include_in_prompt: true
