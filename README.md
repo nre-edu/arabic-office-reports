@@ -7,16 +7,18 @@
 
 [أمثلة جاهزة للنسخ والنتائج المتوقعة](examples/README.md) · [تنزيل المستودع ZIP](https://github.com/nre-edu/arabic-office-reports/archive/refs/heads/main.zip)
 
-## نماذج للمعاينة والتحميل
+## نماذج الإصدار v1.0.0
 
-جرّب المهارة ببيانات وهمية. يمكنك معاينة التقرير وقراءة محتوى ورقتَي Excel قبل تنزيل الملفات.
+النماذج اختيارية وبياناتها وهمية. يمكنك تثبيت المهارة دون تنزيل أي ملف Office أو PDF. تتوفر الملفات في [مرفقات الإصدار الرسمي](https://github.com/nre-edu/arabic-office-reports/releases/tag/v1.0.0).
 
-| النموذج | المعاينة | التحميل المباشر |
+| النموذج | المعاينة النصية | التحميل المباشر |
 |---|---|---|
-| تقرير حالة مشروع قابل للتعديل | [معاينة التقرير بصيغة PDF](samples/sample-report-dummy.pdf) | [تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.docx) |
-| التقرير نفسه للطباعة | [عرض الصفحتين](samples/sample-report-dummy.pdf) | [تحميل PDF](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.pdf) |
-| مصنف متابعة بمعادلات حية | [عرض بيانات الورقتين](samples/README.md#workbook) | [تحميل XLSX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-workbook-dummy.xlsx) |
-| قالب Word فارغ | [معاينة تخطيط الصفحة](samples/README.md#template) | [تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/generic-blank-template.docx) |
+| تقرير حالة مشروع قابل للتعديل | [ملخص التقرير](samples/README.md#report) | [تحميل Word](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-report-dummy.docx) |
+| التقرير نفسه للطباعة | [محتوى الصفحتين](samples/README.md#report) | [تحميل PDF](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-report-dummy.pdf) |
+| مصنف متابعة بمعادلات حية | [عرض بيانات الورقتين](samples/README.md#workbook) | [تحميل Excel](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-workbook-dummy.xlsx) |
+| قالب Word فارغ | [تخطيط الصفحة](samples/README.md#template) | [تحميل القالب](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/generic-blank-template.docx) |
+
+[بصمات SHA-256 وطريقة التحقق من التنزيل](samples/README.md#checksums)
 
 ## التثبيت
 

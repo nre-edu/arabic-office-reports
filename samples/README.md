@@ -2,17 +2,23 @@
 
 هذه النماذج للتدريب فقط. الأرقام والجهات وهمية. استخدم نسخًا محلية للتجربة.
 
+[صفحة الإصدار الرسمي v1.0.0](https://github.com/nre-edu/arabic-office-reports/releases/tag/v1.0.0) · [دليل التثبيت](../README.md)
+
+<a id="report"></a>
+
 ## تقرير حالة مشروع تجريبي
 
-[معاينة التقرير من صفحتين](sample-report-dummy.pdf) · [تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.docx) · [تحميل PDF](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-report-dummy.pdf)
+[تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-report-dummy.docx) · [تحميل PDF](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-report-dummy.pdf)
 
 يوضح التقرير تقدم المشروع الأول في المصنف. أنجز الفريق 6 مهام من أصل 11، أي نحو 55%. عدد الفجوات المفتوحة مؤشر مستقل عن عدد المهام.
+
+تعرض الصفحة الأولى بيانات المشروع وملخص الإنجاز وجدول البنود. تضم الصفحة الثانية إرشادات الاستخدام وخانات الإعداد والمراجعة والاعتماد.
 
 <a id="workbook"></a>
 
 ## معاينة مصنف Excel
 
-[تحميل XLSX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/sample-workbook-dummy.xlsx) · تعرض الجداول التالية محتوى الورقتين. افتح المصنف لتجربة المعادلات وتنسيق الطباعة.
+[تحميل XLSX](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/sample-workbook-dummy.xlsx) · تعرض الجداول التالية محتوى الورقتين. افتح المصنف لتجربة المعادلات وتنسيق الطباعة.
 
 ### حالة مشاريع وهمية
 
@@ -36,7 +42,7 @@
 
 ## معاينة تخطيط القالب الفارغ
 
-[تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/raw/refs/heads/main/samples/generic-blank-template.docx)
+[تحميل DOCX](https://github.com/nre-edu/arabic-office-reports/releases/download/v1.0.0/generic-blank-template.docx)
 
 القالب صفحة واحدة بحجم Letter طولي دون ترويسة أو شعار أو نص. يوضح الرسم مساحة الكتابة، ولا تظهر حدوده في الملف.
 
@@ -56,3 +62,24 @@
 ```
 
 الهامشان الأيمن والأيسر 1.25 بوصة لكل منهما. استخدم قالب جهتك المعتمد محليًا للتقارير الرسمية.
+
+<a id="checksums"></a>
+
+## التحقق من النماذج باستخدام SHA-256
+
+قارن بصمة الملف الذي نزّلته بالبصمة المقابلة له في الجدول. إذا اختلفتا، لا تفتح الملف. تأكّد من اختيار الإصدار الصحيح وأعد التنزيل من صفحة الإصدار. تطابق البصمة يؤكد مطابقة النسخة المنشورة، ولا يغني عن فحص الأمان.
+
+| الملف | SHA-256 |
+|---|---|
+| `sample-report-dummy.docx` | `e8cf71cccd6468a785ed79caf33bd1f9194d9404aa2c7d99e58cf14948ab941d` |
+| `sample-report-dummy.pdf` | `36d7a4e726c45325cf478e688368d02466519a7a68b8f62fc312de3c72ad352d` |
+| `sample-workbook-dummy.xlsx` | `b6c2002fe3ec2870ceb24db2397bf9931ea3983557dbcbe2a3cd9c3aa5fe9aa2` |
+| `generic-blank-template.docx` | `237a6134b7f56063c447680e5726a0fea9749aaffbf135d58ce961f94cef8d6f` |
+
+من مجلد التنزيل في Windows افتح PowerShell وشغّل الأمر التالي مع استبدال اسم الملف عند الحاجة.
+
+```powershell
+Get-FileHash -Algorithm SHA256 -LiteralPath .\sample-report-dummy.docx
+```
+
+في macOS استخدم `shasum -a 256 sample-report-dummy.docx` وفي Linux استخدم `sha256sum sample-report-dummy.docx`. اختلاف حالة الأحرف بين الكبيرة والصغيرة لا يغيّر البصمة.
